@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stapabuka | Artist Portfolio</title>
+  <meta
+    name="description"
+    content="Stapabuka is a dark-themed portfolio website for an artist and animator, featuring comics, commissions, and social links."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="#hero" class="logo">Stapabuka</a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav">
+        <a href="#hero">Home</a>
+        <a href="#comics">Comics</a>
+        <a href="#commissions">Commissions</a>
+        <a href="#socials">Socials</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Artist • Animator • Storyteller</p>
+          <h1>Stapabuka</h1>
+          <p class="hero-description">
+            Welcome to the portfolio of Stapabuka, a creator focused on expressive
+            comics, bold character art, and animated storytelling with a moody visual style.
+          </p>
+          <div class="hero-buttons">
+            <a href="#comics" class="button button-primary">View Comics</a>
+            <a href="#commissions" class="button button-secondary">Request Commission</a>
+          </div>
+        </div>
+
+        <div class="hero-card card">
+          <img
+            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
+            alt="Placeholder featured artwork"
+          >
+          <div class="hero-card-content">
+            <h2>Featured Work</h2>
+            <p>
+              Replace this image with your own banner art, animation still, or main portfolio piece.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="comics">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Comics</p>
+          <h2>Stories and Visual Worlds</h2>
+          <p>
+            A few featured comic projects with cover art, short summaries, and links to read more.
+          </p>
+        </div>
+
+        <div class="comic-grid">
+          <article class="card comic-card">
+            <img
+              src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=80"
+              alt="Placeholder comic cover 1"
+            >
+            <div class="comic-content">
+              <h3>Midnight Echo</h3>
+              <p>
+                A dark fantasy comic about memory, dreams, and the strange voices hidden beneath a sleeping city.
+              </p>
+              <a href="#" class="button button-small">Read Preview</a>
+            </div>
+          </article>
+
+          <article class="card comic-card">
+            <img
+              src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=700&q=80"
+              alt="Placeholder comic cover 2"
+            >
+            <div class="comic-content">
+              <h3>Glass Teeth</h3>
+              <p>
+                A stylized supernatural thriller following a runaway performer who learns monsters can wear familiar faces.
+              </p>
+              <a href="#" class="button button-small">Read Preview</a>
+            </div>
+          </article>
+
+          <article class="card comic-card">
+            <img
+              src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80"
+              alt="Placeholder comic cover 3"
+            >
+            <div class="comic-content">
+              <h3>Starwired</h3>
+              <p>
+                A sci-fi adventure where a lost courier and a broken android cross neon ruins in search of a final transmission.
+              </p>
+              <a href="#" class="button button-small">Read Preview</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="commissions">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Commissions</p>
+          <h2>Work With Stapabuka</h2>
+          <p>
+            Pricing, simple rules, and a request form for clients who want character art, comics, or animated pieces.
+          </p>
+        </div>
+
+        <div class="commission-layout">
+          <div class="card commission-info">
+            <h3>Base Prices</h3>
+            <ul class="info-list">
+              <li>Sketch Portrait: $40</li>
+              <li>Flat Color Character: $80</li>
+              <li>Detailed Illustration: $150</li>
+              <li>Comic Page: $200</li>
+              <li>Short Animation Loop: $250+</li>
+            </ul>
+
+            <h3>Commission Rules</h3>
+            <ul class="info-list">
+              <li>50% payment before work starts.</li>
+              <li>Clear references help speed up the process.</li>
+              <li>Two small revisions are included.</li>
+              <li>Commercial use should be discussed in advance.</li>
+              <li>Deadlines depend on project size and queue.</li>
+            </ul>
+          </div>
+
+          <div class="card commission-form-card">
+            <h3>Commission Request Form</h3>
+            <p class="embed-note">
+              Fill out the Google Form below. If it does not load on your device, use the button to open it in a new tab.
+            </p>
+
+            <div class="form-embed-wrapper">
+              <iframe
+                class="commission-embed"
+                src="https://docs.google.com/forms/d/e/1FAIpQLSfwLyDDTIAg1223R-vC4ilY7u1a07K_zLDFSDgZUVi7ni_SFA/viewform?embedded=true"
+                title="Stapabuka commission request form"
+                loading="lazy"
+              >
+                Loading…
+              </iframe>
+            </div>
+
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSfwLyDDTIAg1223R-vC4ilY7u1a07K_zLDFSDgZUVi7ni_SFA/viewform?usp=dialog"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="button button-primary form-link-button"
+            >
+              Open Form In New Tab
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="socials">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Social Media</p>
+          <h2>Follow the Journey</h2>
+          <p>
+            These are placeholder links for now. Replace them with your real profiles when you are ready.
+          </p>
+        </div>
+
+        <div class="social-grid">
+          <a href="https://discord.com/" target="_blank" rel="noopener noreferrer" class="card social-card">
+            <h3>Discord</h3>
+            <p>Join the community and chat about art, updates, and future drops.</p>
+          </a>
+
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="card social-card">
+            <h3>Instagram</h3>
+            <p>See finished illustrations, character art, and visual process posts.</p>
+          </a>
+
+          <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" class="card social-card">
+            <h3>TikTok</h3>
+            <p>Watch short clips, animations, and behind-the-scenes sketch content.</p>
+          </a>
+
+          <a href="https://telegram.org/" target="_blank" rel="noopener noreferrer" class="card social-card">
+            <h3>Telegram</h3>
+            <p>Get direct updates, announcements, and quick previews of new work.</p>
+          </a>
+
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="card social-card">
+            <h3>YouTube</h3>
+            <p>Find longer videos, art breakdowns, and animation experiments.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Stapabuka. All rights reserved.</p>
+      <a href="#hero">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
